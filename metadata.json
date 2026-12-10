@@ -1,0 +1,6 @@
+{
+  "name": "Vértice IA Bot",
+  "description": "Automação contábil desktop 100% local para Windows 10 e 11. Emissão em lote de FGTS Digital, DCTFWeb, DARF, DAS MEI e Relatório Fiscal usando certificado digital A1 ou A3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
